@@ -21,6 +21,10 @@ nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;paddi
 nav a:hover{border-color:var(--ink)}
 nav a[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .ct{width:100%;border-collapse:collapse;font-size:14px}.ct th{font-weight:500;color:var(--mut);text-align:start;padding:4px 0;border-bottom:1px solid var(--line)}.ct th+th,.ct td+td{text-align:end}.ct td{padding:5px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}.ct tr.cero td{color:var(--mut);opacity:.6}
+.ct th:nth-child(2),.ct td:nth-child(2){color:light-dark(#1f5fb0,#8cbcff);background:light-dark(#e3efff,#10233d);font-weight:700;padding-inline:8px}
+.ct th:nth-child(3),.ct td:nth-child(3){color:light-dark(#b35f00,#ffb35c);background:light-dark(#fff1e0,#3a2510);font-weight:700;padding-inline:8px}
+#k-ba{border-color:#1f6fd1;border-width:2px}#k-ba b{color:light-dark(#1f5fb0,#8cbcff)}#k-sa{border-color:#e07b00;border-width:2px}#k-sa b{color:light-dark(#b35f00,#ffb35c)}
+#ilug button[data-l=ba]{border-color:#1f6fd1}#ilug button[data-l=salta]{border-color:#e07b00}
 main section{display:none}main section.on{display:block}
 .kpi{cursor:pointer}
 
@@ -90,7 +94,7 @@ footer{color:var(--mut);font-size:13px;padding:20px 0 40px}
 <h2>Inventario</h2>
 <p class="note">Unidades por color en Buenos Aires y en Salta. Se actualiza cada hora desde tu inventario privado, donde se cargan el stock, los precios de compra y los productos nuevos. Los precios de compra no se muestran aquí porque esta página es pública.</p>
 <div class="tools"><input id="iq" type="search" placeholder="Buscar en el inventario…" aria-label="Buscar en el inventario"><span id="ilug" style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" data-l="todos" aria-pressed="true">Todo</button><button type="button" data-l="ba" aria-pressed="false">En Buenos Aires</button><button type="button" data-l="salta" aria-pressed="false">En Salta</button></span><a class="btn" href="https://claude.ai/artifact/4hv8CvyhESu5NSqgYZAdnk" target="_blank" rel="noopener">Editar inventario ↗</a></div>
-<div class="kpis" style="margin:0 0 14px"><div class="kpi"><b id="iTot">—</b><span>Unidades en total</span></div><div class="kpi"><b id="iBA">—</b><span>En Buenos Aires</span></div><div class="kpi"><b id="iSA">—</b><span>En Salta</span></div></div>
+<div class="kpis" style="margin:0 0 14px"><div class="kpi"><b id="iTot">—</b><span>Unidades en total</span></div><div class="kpi" id="k-ba"><b id="iBA">—</b><span>En Buenos Aires</span></div><div class="kpi" id="k-sa"><b id="iSA">—</b><span>En Salta</span></div></div>
 <div class="grid" id="inv"></div>
 </section>
 
