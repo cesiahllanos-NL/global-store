@@ -537,27 +537,6 @@
    ]
   },
   {
-   "producto": "Set de cocina 2 en 1",
-   "respuestas": [
-    {
-     "tema": "Disponibilidad",
-     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
-    },
-    {
-     "tema": "Precio (Marketplace)",
-     "texto": "¡Hola! El precio es $22.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
-    },
-    {
-     "tema": "Retiro y entrega",
-     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
-    },
-    {
-     "tema": "Envío",
-     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
-    }
-   ]
-  },
-  {
    "producto": "Colcha reversible 2 plazas",
    "respuestas": [
     {
