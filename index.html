@@ -80,6 +80,14 @@ footer{color:var(--mut);font-size:13px;padding:20px 0 40px}
 <div class="list" id="rlist"></div>
 </section>
 
+<section id="inventario">
+<h2>Inventario</h2>
+<p class="note">Unidades por color en Buenos Aires y en Salta. Se actualiza cada hora desde tu inventario privado, donde se cargan el stock, los precios de compra y los productos nuevos. Los precios de compra no se muestran aquí porque esta página es pública.</p>
+<div class="tools"><input id="iq" type="search" placeholder="Buscar en el inventario…" aria-label="Buscar en el inventario"><a class="btn" href="https://claude.ai/artifact/4hv8CvyhESu5NSqgYZAdnk" target="_blank" rel="noopener">Editar inventario ↗</a></div>
+<div class="kpis" style="margin:0 0 14px"><div class="kpi"><b id="iTot">—</b><span>Unidades en total</span></div><div class="kpi"><b id="iBA">—</b><span>En Buenos Aires</span></div><div class="kpi"><b id="iSA">—</b><span>En Salta</span></div></div>
+<div class="list" id="inv"></div>
+</section>
+
 <section id="ventas">
 <h2>Ventas</h2>
 <p class="note">Sin datos de compradores.</p>
@@ -148,6 +156,21 @@ Promise.all([get('datos/productos.json'), get('datos/ventas.json'), get('datos/m
 <a class="btn" href="${esc(m.link)}" target="_blank" rel="noopener">Responder</a></div>`).join('') : '<div class="empty">No hay mensajes sin responder.</div>';
   const u = [pr && pr.actualizado, ms && ms.actualizado].filter(Boolean).sort().pop();
   $('upd').textContent = u ? 'Actualizado ' + fdate(u) + '.' : '';
+});
+get('datos/inventario.json').then((I) => {
+  if (!I) return;
+  const n = (v) => v == null ? 0 : v;
+  let ba = 0, sa = 0;
+  I.productos.forEach((p) => p.colores.forEach((c) => { ba += n(c.ba); sa += n(c.salta); }));
+  $('iTot').textContent = ba + sa; $('iBA').textContent = ba; $('iSA').textContent = sa;
+  const draw = () => {
+    const q = $('iq').value.trim().toLowerCase();
+    $('inv').innerHTML = I.productos.filter((p) => !q || (p.producto + ' ' + p.colores.map((c) => c.color).join(' ')).toLowerCase().includes(q)).map((p) => {
+      const b = p.colores.reduce((a, c) => a + n(c.ba), 0), s = p.colores.reduce((a, c) => a + n(c.salta), 0);
+      return `<div class="item" style="grid-template-columns:1fr auto"><div><div class="t">${esc(p.producto)}</div><div class="m">${p.colores.map((c) => `${esc(c.color)}: BA ${n(c.ba)} · Salta ${n(c.salta)}`).join(' &nbsp;|&nbsp; ')}</div></div><div style="text-align:end"><b style="font-family:Archivo,sans-serif;font-size:24px">${b + s}</b><div class="m">BA ${b} · Salta ${s}</div></div></div>`;
+    }).join('') || '<div class="empty">Ningún producto coincide.</div>';
+  };
+  $('iq').addEventListener('input', draw); draw();
 });
 get('datos/respuestas.json').then((R) => {
   if (!R) return;
