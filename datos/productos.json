@@ -28,7 +28,7 @@
    "ml_recibis": 47800,
    "mkp_precio": null,
    "envio": "Envío gratis",
-   "foto": null,
+   "foto": "fotos/carrito.jpg",
    "link": "https://articulo.mercadolibre.com.ar/MLA-3869722950"
   },
   {
@@ -38,7 +38,7 @@
    "ml_recibis": 43097.5,
    "mkp_precio": null,
    "envio": "Envío gratis",
-   "foto": null,
+   "foto": "fotos/tablero.jpg",
    "link": "https://articulo.mercadolibre.com.ar/MLA-2041548591"
   },
   {
@@ -58,7 +58,7 @@
    "ml_recibis": 43000,
    "mkp_precio": null,
    "envio": "A cargo del comprador",
-   "foto": null,
+   "foto": "fotos/puff.jpg",
    "link": "https://articulo.mercadolibre.com.ar/MLA-3898384628"
   },
   {
@@ -238,7 +238,7 @@
    "ml_recibis": null,
    "mkp_precio": 27000,
    "envio": null,
-   "foto": null,
+   "foto": "fotos/colcha.jpg",
    "link": null
   },
   {
@@ -248,7 +248,7 @@
    "ml_recibis": null,
    "mkp_precio": 20000,
    "envio": null,
-   "foto": null,
+   "foto": "fotos/pantalones.jpg",
    "link": null
   }
  ]
