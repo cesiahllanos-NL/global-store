@@ -65,12 +65,19 @@ footer{color:var(--mut);font-size:13px;padding:20px 0 40px}
 <div class="kpi"><b id="kMkp">—</b><span>Avisos en Marketplace</span></div>
 </div>
 </header>
-<nav><a href="#mensajes">Mensajes</a><a href="#ventas">Ventas</a><a href="#productos">Productos</a></nav>
+<nav><a href="#mensajes">Mensajes</a><a href="#respuestas">Respuestas</a><a href="#ventas">Ventas</a><a href="#productos">Productos</a><a href="https://claude.ai/artifact/4hv8CvyhESu5NSqgYZAdnk" target="_blank" rel="noopener">Inventario (privado) ↗</a></nav>
 
 <section id="mensajes">
 <h2>Mensajes</h2>
 <p class="note">Preguntas y mensajes sin responder de Mercado Libre y Marketplace. Se revisan cada hora y llega un correo cuando hay uno nuevo. Por privacidad, aquí no se muestran nombres ni el texto del cliente: entra con el botón para leerlo y responder.</p>
 <div class="list" id="msgs"></div>
+</section>
+
+<section id="respuestas">
+<h2>Respuestas rápidas</h2>
+<p class="note">Elige el producto y copia la respuesta para pegarla en Mercado Libre o Messenger. Claude usa estas mismas respuestas cuando responde por ti, siempre con tu aprobación.</p>
+<div class="tools"><select id="rsel" aria-label="Producto" style="flex:1 1 260px;font:inherit;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink)"></select></div>
+<div class="list" id="rlist"></div>
 </section>
 
 <section id="ventas">
@@ -141,6 +148,17 @@ Promise.all([get('datos/productos.json'), get('datos/ventas.json'), get('datos/m
 <a class="btn" href="${esc(m.link)}" target="_blank" rel="noopener">Responder</a></div>`).join('') : '<div class="empty">No hay mensajes sin responder.</div>';
   const u = [pr && pr.actualizado, ms && ms.actualizado].filter(Boolean).sort().pop();
   $('upd').textContent = u ? 'Actualizado ' + fdate(u) + '.' : '';
+});
+get('datos/respuestas.json').then((R) => {
+  if (!R) return;
+  const sel = $('rsel');
+  sel.innerHTML = '<option value="">Respuestas generales</option>' + R.productos.map((p, i) => `<option value="${i}">${esc(p.producto)}</option>`).join('');
+  const draw = () => {
+    const L = sel.value === '' ? R.generales : R.productos[+sel.value].respuestas;
+    $('rlist').innerHTML = L.map((r, i) => `<div class="item" style="grid-template-columns:1fr auto"><div><div class="t">${esc(r.tema)}</div><div class="m" style="color:var(--ink);font-size:15px">${esc(r.texto)}</div></div><button type="button" class="btn" data-i="${i}" style="border:0;cursor:pointer">Copiar</button></div>`).join('');
+    $('rlist').querySelectorAll('button').forEach((b) => b.onclick = () => { navigator.clipboard.writeText(L[+b.dataset.i].texto).then(() => { b.textContent = 'Copiado'; setTimeout(() => b.textContent = 'Copiar', 1500); }); });
+  };
+  sel.onchange = draw; draw();
 });
 })();
 </script>

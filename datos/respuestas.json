@@ -1,0 +1,604 @@
+{
+ "generales": [
+  {
+   "tema": "Saludo",
+   "texto": "¡Hola! Gracias por escribir. Sí, está disponible. ¿Te ayudo con algo más?"
+  },
+  {
+   "tema": "¿Es nuevo?",
+   "texto": "Sí, es nuevo y viene en su caja original."
+  },
+  {
+   "tema": "Formas de pago (Marketplace)",
+   "texto": "Puedes pagar en efectivo o por transferencia al retirar.",
+   "revisar": true
+  },
+  {
+   "tema": "Reserva",
+   "texto": "Te lo reservo hasta mañana. ¿Qué día y horario te queda cómodo para retirarlo en Palermo, cerca de Plaza Italia?"
+  }
+ ],
+ "productos": [
+  {
+   "producto": "Estación musical Montessori 8 en 1",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $95.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $159.000. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Cubo didáctico de madera 8 en 1",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $90.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $139.000. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Juguete didáctico de madera beige",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $76.000. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Tablero didáctico 3 en 1 abecedario",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $70.500. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Boxeador musical con guantes",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $45.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $59.900. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Sillón puff fiaca (usado)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $50.000. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Vaso shaker 2 en 1 con pastillero",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $45.000. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Botella doble pico 520 ml",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible en rosa y blanco. ¿Qué color te gustaría?"
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $32.900. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Juego huerta de madera",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $28.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $32.900. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Set alimentación bebé",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible en celeste y lila. ¿Qué color te gustaría?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $25.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $32.000. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Laberinto magnético granja",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $10.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $30.000. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Utensilios de cocina silicona 12 piezas",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible en negro y verde agua. ¿Qué color te gustaría?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $25.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $29.999. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Hielera balde con cubetera y pinza",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $25.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $28.999. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Bandera comunidad sorda LSA",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $20.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $26.900. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Cocina valija bus rosa",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $26.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $24.499. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Kit cuidado e higiene bebé",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible en rosa y celeste. ¿Qué color te gustaría?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $15.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $22.000. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Cepillo capibara",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible en azul, rosa, violeta y fucsia. ¿Qué color te gustaría?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $15.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $19.900. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Pañuelo LSA Identidad e Inclusión",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $19.000. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Set vajilla infantil lila",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $18.900. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Cepillo de pelo gatita celeste",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $7.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $17.000. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Kit pulseras con letras",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $12.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $15.900. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Pañuelo LSA Identidad y Cultura",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Mercado Libre)",
+     "texto": "¡Hola! El precio publicado es $15.000. Puedes comprarlo directamente desde la publicación; si eliges retiro, coordinamos la entrega en Palermo, cerca de Plaza Italia."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Set de cocina 2 en 1",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $22.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Colcha reversible 2 plazas",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $27.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Pantalones de pana para niña",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, está disponible. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio (Marketplace)",
+     "texto": "¡Hola! El precio es $20.000. Es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario."
+    },
+    {
+     "tema": "Retiro y entrega",
+     "texto": "Se retira en Palermo, cerca de Plaza Italia. Una vez hecha la compra coordinamos día y horario por este medio."
+    },
+    {
+     "tema": "Envío",
+     "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  }
+ ]
+}
