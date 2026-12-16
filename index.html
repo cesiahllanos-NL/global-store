@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Store · Panel de ventas</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f2ee,#14130f);--panel:light-dark(#fff,#1f1d19);--ink:light-dark(#16140f,#f2eee6);--mut:light-dark(#615b51,#a9a197);--line:light-dark(#dcd6cc,#37322b);--ml:#f5c400;--mlink:light-dark(#2d3277,#a9b0ff);--fb:#1877f2;--ok:light-dark(#1f7a3d,#7ed79c);--warn:light-dark(#b3261e,#ff9a8f);--acc:light-dark(#c8371e,#ff8f75)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+header{padding:28px 0 8px}
+h1{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(34px,6vw,56px);line-height:1;margin:0}
+.sub{color:var(--mut);margin:6px 0 0}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}
+nav a:hover{border-color:var(--ink)}
+section{padding:26px 0}
+h2{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(24px,3.4vw,32px);margin:0 0 4px}
+.note{color:var(--mut);font-size:14px;margin:0 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin-top:18px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi b{display:block;font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(28px,4vw,40px);line-height:1.05}
+.kpi span{color:var(--mut);font-size:14px}
+.kpi.hot{background:var(--acc);border-color:var(--acc);color:#fff}.kpi.hot span{color:#ffe6df}
+.list{display:grid;gap:10px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center}
+.badge{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.b-ml{background:var(--ml);color:#2d3277}.b-fb{background:var(--fb);color:#fff}
+.item .t{font-weight:600}.item .m{color:var(--mut);font-size:14px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:14px;padding:8px 14px;border-radius:8px;background:var(--ink);color:var(--bg);white-space:nowrap}
+.empty{color:var(--mut);background:var(--panel);border:1px dashed var(--line);border-radius:12px;padding:18px}
+.urg{color:var(--warn);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:1;background:#fff;display:grid;place-items:center;color:#9a9388;font-size:14px;position:relative;overflow:hidden}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.card .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .n{font-weight:700;line-height:1.25}
+.row{display:flex;justify-content:space-between;gap:8px;font-size:14px;border-top:1px solid var(--line);padding-top:6px}
+.row span{color:var(--mut)}.row b{font-family:Archivo,sans-serif;font-weight:700;font-variant-numeric:tabular-nums}
+.st{font-size:13px;font-weight:600}.st.ok{color:var(--ok)}.st.no{color:var(--warn)}.st.mk{color:var(--fb)}
+.card a{color:var(--mlink);font-size:14px;font-weight:600}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tools input{flex:1 1 240px;font:inherit;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.tools button{font:inherit;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+footer{color:var(--mut);font-size:13px;padding:20px 0 40px}
+@media(max-width:560px){.item{grid-template-columns:1fr}.item .btn{justify-self:start}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Global Store</h1>
+<p class="sub">Mensajes, ventas y publicaciones de Mercado Libre y Marketplace. <span id="upd"></span></p>
+<div class="kpis">
+<div class="kpi" id="k-msg"><b id="kMsg">—</b><span>Mensajes sin responder</span></div>
+<div class="kpi" id="k-env"><b id="kEnv">—</b><span>Ventas por enviar</span></div>
+<div class="kpi"><b id="kAct">—</b><span>Publicaciones activas en Mercado Libre</span></div>
+<div class="kpi"><b id="kMkp">—</b><span>Avisos en Marketplace</span></div>
+</div>
+</header>
+<nav><a href="#mensajes">Mensajes</a><a href="#ventas">Ventas</a><a href="#productos">Productos</a></nav>
+
+<section id="mensajes">
+<h2>Mensajes</h2>
+<p class="note">Preguntas y mensajes sin responder de Mercado Libre y Marketplace. Se revisan cada hora y llega un correo cuando hay uno nuevo. Por privacidad, aquí no se muestran nombres ni el texto del cliente: entra con el botón para leerlo y responder.</p>
+<div class="list" id="msgs"></div>
+</section>
+
+<section id="ventas">
+<h2>Ventas</h2>
+<p class="note">Sin datos de compradores.</p>
+<div class="list" id="vts"></div>
+</section>
+
+<section id="productos">
+<h2>Productos</h2>
+<p class="note">Por unidad. En Mercado Libre, "Recibimos" es lo que queda después de la comisión (y del envío cuando es gratis). En Marketplace se recibe el precio completo.</p>
+<div class="tools">
+<input id="q" type="search" placeholder="Buscar producto…" aria-label="Buscar producto">
+<button type="button" data-f="todos" aria-pressed="true">Todos</button>
+<button type="button" data-f="ml" aria-pressed="false">En Mercado Libre</button>
+<button type="button" data-f="mkp" aria-pressed="false">En Marketplace</button>
+<button type="button" data-f="ambos" aria-pressed="false">En los dos</button>
+</div>
+<div class="grid" id="prods"></div>
+</section>
+<footer>Global Store · Buenos Aires. Página de uso interno.</footer>
+</div>
+<script>
+(() => {
+const $ = (id) => document.getElementById(id);
+const money = (v) => v == null ? '—' : '$ ' + Number(v).toLocaleString('es-AR', { maximumFractionDigits: 2 });
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const ago = (iso) => { if (!iso) return ''; const m = Math.round((Date.now() - new Date(iso)) / 60000); if (m < 60) return 'hace ' + Math.max(m, 1) + ' min'; const h = Math.round(m / 60); if (h < 48) return 'hace ' + h + ' h'; return 'hace ' + Math.round(h / 24) + ' días'; };
+const fdate = (iso) => new Date(iso).toLocaleString('es-AR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+const get = (u) => fetch(u + '?v=' + Date.now()).then((r) => r.ok ? r.json() : null).catch(() => null);
+let P = [], filtro = 'todos';
+function drawProds() {
+  const q = $('q').value.trim().toLowerCase();
+  const L = P.filter((p) => (!q || p.producto.toLowerCase().includes(q)) &&
+    (filtro === 'todos' || (filtro === 'ml' && p.ml_precio) || (filtro === 'mkp' && p.mkp_precio) || (filtro === 'ambos' && p.ml_precio && p.mkp_precio)));
+  $('prods').innerHTML = L.map((p) => {
+    const st = p.estado.startsWith('Activa') ? 'ok' : p.estado.startsWith('Solo') ? 'mk' : 'no';
+    return `<article class="card"><div class="ph">${p.foto ? `<img src="${esc(p.foto)}" alt="${esc(p.producto)}" loading="lazy">` : 'Sin foto'}</div>
+<div class="bd"><div class="n">${esc(p.producto)}</div><div class="st ${st}">${esc(p.estado)}</div>
+<div class="row"><span>Precio Mercado Libre</span><b>${money(p.ml_precio)}</b></div>
+<div class="row"><span>Recibimos en ML</span><b>${money(p.ml_recibis)}</b></div>
+<div class="row"><span>Marketplace</span><b>${money(p.mkp_precio)}</b></div>
+${p.envio ? `<div class="row"><span>Envío ML</span><span>${esc(p.envio)}</span></div>` : ''}
+${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">Ver en Mercado Libre</a>` : ''}</div></article>`;
+  }).join('') || '<div class="empty">Ningún producto coincide.</div>';
+}
+document.querySelectorAll('.tools button').forEach((b) => b.addEventListener('click', () => {
+  filtro = b.dataset.f; document.querySelectorAll('.tools button').forEach((x) => x.setAttribute('aria-pressed', x === b)); drawProds();
+}));
+$('q').addEventListener('input', drawProds);
+Promise.all([get('datos/productos.json'), get('datos/ventas.json'), get('datos/mensajes.json')]).then(([pr, vt, ms]) => {
+  P = (pr && pr.productos) || [];
+  $('kAct').textContent = P.filter((p) => p.ml_precio && p.estado.startsWith('Activa')).length;
+  $('kMkp').textContent = P.filter((p) => p.mkp_precio).length;
+  drawProds();
+  const V = Array.isArray(vt) ? vt : [];
+  const env = V.filter((v) => /enviar|despach/i.test(v.estado)).length;
+  $('kEnv').textContent = env; if (env) $('k-env').classList.add('hot');
+  $('vts').innerHTML = V.length ? V.slice().sort((a, b) => b.fecha.localeCompare(a.fecha)).map((v) =>
+    `<div class="item"><span class="badge ${v.canal === 'Marketplace' ? 'b-fb' : 'b-ml'}">${esc(v.canal)}</span>
+<div><div class="t">${esc(v.producto)}${v.variante ? ' · ' + esc(v.variante) : ''} · ${v.unidades} u. · ${money(v.precio)}</div>
+<div class="m ${/enviar|despach/i.test(v.estado) ? 'urg' : ''}">${esc(v.estado)} · ${fdate(v.fecha)}</div></div><span></span></div>`).join('') : '<div class="empty">Sin ventas registradas.</div>';
+  const M = (ms && ms.mensajes) || [];
+  $('kMsg').textContent = M.length; if (M.length) $('k-msg').classList.add('hot');
+  $('msgs').innerHTML = M.length ? M.map((m) =>
+    `<div class="item"><span class="badge ${m.canal === 'Marketplace' ? 'b-fb' : 'b-ml'}">${esc(m.canal)}</span>
+<div><div class="t">${esc(m.tipo || 'Mensaje')} sobre ${esc(m.producto || 'una publicación')}</div><div class="m">${ago(m.fecha)}</div></div>
+<a class="btn" href="${esc(m.link)}" target="_blank" rel="noopener">Responder</a></div>`).join('') : '<div class="empty">No hay mensajes sin responder.</div>';
+  const u = [pr && pr.actualizado, ms && ms.actualizado].filter(Boolean).sort().pop();
+  $('upd').textContent = u ? 'Actualizado ' + fdate(u) + '.' : '';
+});
+})();
+</script>
+</body>
+</html>
