@@ -250,7 +250,7 @@
      "salta": null
     },
     {
-     "color": "Celeste",
+     "color": "Azul",
      "ba": 1,
      "salta": null
     }
@@ -287,6 +287,36 @@
     {
      "color": "Azul",
      "ba": 1,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Set de cocina 2 en 1",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": null,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Colcha reversible 2 plazas (corderito / pana)",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": null,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Pantalones de pana para niña (diseño corazón)",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": null,
      "salta": null
     }
    ]
