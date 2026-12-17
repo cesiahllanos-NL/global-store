@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T16:05:43-03:00",
+ "actualizado": "2026-12-17T18:10:00-03:00",
  "productos": [
   {
    "producto": "Utensilios de cocina 12 pzs",
@@ -318,6 +318,146 @@
      "color": "Único",
      "ba": 0,
      "salta": 0
+    }
+   ]
+  },
+  {
+   "producto": "Pistola de burbujas eléctrica capibara con luz",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Pistola de burbujas eléctrica My Melody con luz y frasco",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Pistola de burbujas eléctrica Kuromi con luz y frasco",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Set de utensilios de cocina silicona y madera con contenedor",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Set de utensilios de cocina silicona y madera con soportes",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Cartuchera escolar 3D Dragon Ball Goku",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Cartuchera escolar Stitch de un solo cierre",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Cartuchera escolar 3D capibara",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Perfiladora de cejas eléctrica inalámbrica tipo lápiz",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Perfiladora de cejas y depiladora facial 2 en 1 recargable USB",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Botella de agua dual 2 en 1 Cinnamoroll con sorbete y tira",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Botella de agua dual 2 en 1 Hello Kitty con sorbete y tira",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Botella de agua dual 2 en 1 con sorbete y tapa doble (infantil)",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
+    }
+   ]
+  },
+  {
+   "producto": "Botella de agua dual 680 ml dos sabores con sorbete y correa",
+   "colores": [
+    {
+     "color": "Único",
+     "ba": 0,
+     "salta": null
     }
    ]
   }
