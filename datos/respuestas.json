@@ -15,6 +15,18 @@
   {
    "tema": "Reserva",
    "texto": "Te lo reservo hasta mañana. ¿Qué día y horario te queda cómodo para retirarlo en Palermo, cerca de Plaza Italia?"
+  },
+  {
+   "tema": "Disponible (Salta)",
+   "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+  },
+  {
+   "tema": "Retiro (Salta)",
+   "texto": "Se retira en Salta. Dime qué día y horario te queda cómodo y lo coordinamos."
+  },
+  {
+   "tema": "Agotado (Salta)",
+   "texto": "¡Hola! Perdón, ese ya se agotó. ¿Te puedo ofrecer otro modelo?"
   }
  ],
  "productos": [
@@ -575,6 +587,188 @@
     {
      "tema": "Envío",
      "texto": "Sí, hacemos envíos. Por Mercado Libre el envío se elige al comprar; por Marketplace lo enviamos por Vía Cargo, a cargo del comprador."
+    }
+   ]
+  },
+  {
+   "producto": "Pistola de agua capibara (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $11.900. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Pistola de agua My Melody (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $11.900. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Pistola de agua Kuromi (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $11.900. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Organizador de utensilios con contenedor (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $18.500. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Organizador de utensilios con soportes (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $18.000. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Cartuchera Goku (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $5.500. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Cartuchera Stitch (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $5.500. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Cartuchera capibara (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $5.500. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Perfiladora tipo lápiz (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $13.200. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Perfiladora 2 en 1 (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $18.700. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Botella Cinnamoroll (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $18.900. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Botella Hello Kitty (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $18.900. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Botella dual infantil (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $19.800. Es nuevo y se retira en Salta, coordinando día y horario."
+    }
+   ]
+  },
+  {
+   "producto": "Botella 680 ml dos sabores (Salta)",
+   "respuestas": [
+    {
+     "tema": "Disponibilidad",
+     "texto": "¡Hola! Sí, todavía está disponible 😊 Lo puedes retirar en Salta y coordinamos el día y horario que te quede mejor. ¿Te lo reservo?"
+    },
+    {
+     "tema": "Precio",
+     "texto": "¡Hola! El precio es $19.800. Es nuevo y se retira en Salta, coordinando día y horario."
     }
    ]
   }

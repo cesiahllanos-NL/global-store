@@ -39,7 +39,7 @@ h2{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(24px,3.4vw,32p
 .list{display:grid;gap:10px}
 .item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center}
 .badge{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
-.b-ml{background:var(--ml);color:#2d3277}.b-fb{background:var(--fb);color:#fff}
+.b-ml{background:var(--ml);color:#2d3277}.b-fb{background:var(--fb);color:#fff}.b-sa{background:#e07b00;color:#fff}
 .item .t{font-weight:600}.item .m{color:var(--mut);font-size:14px}
 .btn{display:inline-block;text-decoration:none;font-weight:600;font-size:14px;padding:8px 14px;border-radius:8px;background:var(--ink);color:var(--bg);white-space:nowrap}
 .empty{color:var(--mut);background:var(--panel);border:1px dashed var(--line);border-radius:12px;padding:18px}
@@ -79,7 +79,7 @@ footer{color:var(--mut);font-size:13px;padding:20px 0 40px}
 <main>
 <section id="mensajes">
 <h2>Mensajes</h2>
-<p class="note">Preguntas y mensajes sin responder de Mercado Libre y Marketplace. Se revisan cada hora y llega un correo cuando hay uno nuevo. Por privacidad, aquí no se muestran nombres ni el texto del cliente: entra con el botón para leerlo y responder.</p>
+<p class="note">Preguntas y mensajes sin responder de Mercado Libre, Marketplace Buenos Aires y Marketplace Salta (Facebook de Daisi). Se revisan cada hora y llega un correo cuando hay uno nuevo. Por privacidad, aquí no se muestran nombres ni el texto del cliente: entra con el botón para leerlo y responder.</p>
 <div class="list" id="msgs"></div>
 </section>
 
@@ -147,6 +147,7 @@ document.querySelectorAll('.tools button').forEach((b) => b.addEventListener('cl
   filtro = b.dataset.f; document.querySelectorAll('.tools button').forEach((x) => x.setAttribute('aria-pressed', x === b)); drawProds();
 }));
 $('q').addEventListener('input', drawProds);
+const bc = (c) => /salta/i.test(c || '') ? 'b-sa' : /marketplace/i.test(c || '') ? 'b-fb' : 'b-ml';
 const views = ['mensajes', 'respuestas', 'inventario', 'ventas', 'productos'];
 const show = () => {
   const v = views.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'mensajes';
@@ -165,14 +166,14 @@ Promise.all([get('datos/productos.json'), get('datos/ventas.json'), get('datos/m
   const env = V.filter((v) => /enviar|despach/i.test(v.estado)).length;
   $('kEnv').textContent = env; if (env) $('k-env').classList.add('hot');
   $('vts').innerHTML = V.length ? V.slice().sort((a, b) => b.fecha.localeCompare(a.fecha)).map((v) =>
-    `<div class="item"><span class="badge ${v.canal === 'Marketplace' ? 'b-fb' : 'b-ml'}">${esc(v.canal)}</span>
+    `<div class="item"><span class="badge ${bc(v.canal)}">${esc(v.canal)}</span>
 <div><div class="t">${esc(v.producto)}${v.variante ? ' · ' + esc(v.variante) : ''} · ${v.unidades} u. · ${money(v.precio)}</div>
 <div class="m ${/enviar|despach/i.test(v.estado) ? 'urg' : ''}">${esc(v.estado)} · ${fdate(v.fecha)}</div></div><span></span></div>`).join('') : '<div class="empty">Sin ventas registradas.</div>';
   const M = (ms && ms.mensajes) || [];
   $('kMsg').textContent = M.length; if (M.length) $('k-msg').classList.add('hot');
   $('msgs').innerHTML = M.length ? M.map((m) =>
-    `<div class="item"><span class="badge ${m.canal === 'Marketplace' ? 'b-fb' : 'b-ml'}">${esc(m.canal)}</span>
-<div><div class="t">${esc(m.tipo || 'Mensaje')} sobre ${esc(m.producto || 'una publicación')}</div><div class="m">${ago(m.fecha)}</div></div>
+    `<div class="item"><span class="badge ${bc(m.canal)}">${esc(m.canal)}</span>
+<div><div class="t">${esc(m.tipo || 'Mensaje')} sobre ${esc(m.producto || 'una publicación')}</div><div class="m">${ago(m.fecha)}${/salta/i.test(m.canal) ? ' · se abre en el Facebook de Daisi' : ''}</div></div>
 <a class="btn" href="${esc(m.link)}" target="_blank" rel="noopener">Responder</a></div>`).join('') : '<div class="empty">No hay mensajes sin responder.</div>';
   const u = [pr && pr.actualizado, ms && ms.actualizado].filter(Boolean).sort().pop();
   $('upd').textContent = u ? 'Actualizado ' + fdate(u) + '.' : '';
