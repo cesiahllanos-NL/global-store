@@ -1,4 +1,21 @@
 {
-  "actualizado": "2026-12-18T22:47:00-03:00",
-  "mensajes": []
+  "actualizado": "2026-12-19T09:15:00-03:00",
+  "mensajes": [
+    {
+      "canal": "Marketplace Salta",
+      "tipo": "Pregunta disponibilidad",
+      "producto": "Vaso térmico de acero inoxidable",
+      "fecha": "2026-12-19T09:04:00-03:00",
+      "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
+      "id": "mkp-salta-vaso-20261219-0904"
+    },
+    {
+      "canal": "Marketplace Salta",
+      "tipo": "Pregunta precio",
+      "producto": "Walkie talkie Kuromi",
+      "fecha": "2026-12-19T05:56:00-03:00",
+      "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
+      "id": "mkp-salta-walkie-20261219-0556"
+    }
+  ]
 }
