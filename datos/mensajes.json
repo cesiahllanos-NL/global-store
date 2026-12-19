@@ -1,13 +1,21 @@
 {
- "actualizado": "2026-12-18T12:40:00-03:00",
- "mensajes": [
-  {
-   "canal": "Marketplace Salta",
-   "tipo": "Coordinar entrega (pregunta el lugar)",
-   "producto": "Máquina de donas",
-   "fecha": "2026-12-18T12:23:00-03:00",
-   "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
-   "id": "mkp-salta-donas-20261218-1223"
-  }
- ]
+  "actualizado": "2026-12-18T22:45:00-03:00",
+  "mensajes": [
+    {
+      "canal": "Marketplace Salta",
+      "tipo": "Coordinar entrega (pregunta el lugar)",
+      "producto": "Máquina de donas",
+      "fecha": "2026-12-18T12:23:00-03:00",
+      "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
+      "id": "mkp-salta-donas-20261218-1223"
+    },
+    {
+      "canal": "Marketplace Salta",
+      "tipo": "Pregunta precio",
+      "producto": "Máquina de donas",
+      "fecha": "2026-12-18T16:33:00-03:00",
+      "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
+      "id": "mkp-salta-donas-20261218-1633"
+    }
+  ]
 }
