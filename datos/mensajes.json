@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:05:00-03:00",
+ "actualizado": "2026-12-21T16:40:00-03:00",
  "mensajes": [
   {
    "canal": "Marketplace Salta",
@@ -8,6 +8,22 @@
    "fecha": "2026-12-21",
    "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
    "id": "mkp-salta-donas-20261221-0704"
+  },
+  {
+   "canal": "Marketplace Salta",
+   "tipo": "Coordinar entrega",
+   "producto": "Botella de agua dual 680 ml dos sabores",
+   "fecha": "2026-12-21",
+   "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
+   "id": "mkp-salta-botella680-20261221-1519"
+  },
+  {
+   "canal": "Marketplace",
+   "tipo": "Pregunta stock",
+   "producto": "Sillón puff fiaca grande eco cuero gris oscuro, usado",
+   "fecha": "2026-12-21",
+   "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
+   "id": "mkp-ba-puff-20261221-1530"
   }
  ]
 }
