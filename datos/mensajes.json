@@ -1,15 +1,6 @@
 {
- "actualizado": "2026-12-21T18:40:00-03:00",
- "mensajes": [
-  {
-   "canal": "Marketplace Salta",
-   "tipo": "Mensaje sin responder",
-   "producto": "Pistola de burbujas eléctrica capibara con luz",
-   "fecha": "2026-12-21",
-   "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
-   "id": "mkp-salta-pistolacapibara-20261221-1830"
-  }
- ],
+ "actualizado": "2026-12-23T00:53:00-03:00",
+ "mensajes": [],
  "conversaciones": [
   {
    "id": "ba-cubo-1",
@@ -77,17 +68,40 @@
    "canal": "Marketplace Salta",
    "producto": "Pistola de burbujas eléctrica capibara con luz",
    "foto": null,
-   "estado": "Sin responder",
-   "fecha": "2026-12-21T17:43:00-03:00",
-   "nota": "Falta que se vuelva a iniciar sesión en el Facebook de Daisi.",
+   "estado": "Respondido",
+   "fecha": "2026-12-23T00:50:00-03:00",
    "chat": [
     {
      "de": "cliente",
      "texto": "Hola. ¿Sigue estando disponible?",
      "hora": "2026-12-21T17:43:00-03:00"
+    },
+    {
+     "de": "tu",
+     "texto": "¡Hola! Perdón por la demora. Sí, todavía está disponible. Cuesta $11.900 y es nueva. La puedes retirar en el café LSA del centro de Salta y se paga en efectivo o transferencia. ¿Te la reservo?",
+     "hora": "2026-12-23T00:50:00-03:00"
     }
-   ],
-   "borrador": "¡Hola! Sí, todavía está disponible. Cuesta $11.900 y es nueva. La puedes retirar en el café LSA del centro de Salta y se paga en efectivo o transferencia. ¿Te la reservo?"
+   ]
+  },
+  {
+   "id": "salta-pistola-2",
+   "canal": "Marketplace Salta",
+   "producto": "Pistola de burbujas eléctrica My Melody con luz y frasco",
+   "foto": null,
+   "estado": "Respondido",
+   "fecha": "2026-12-23T00:52:00-03:00",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "Hola que precio?",
+     "hora": "2026-12-22T08:59:00-03:00"
+    },
+    {
+     "de": "tu",
+     "texto": "¡Hola! Cuesta $11.900 y es nueva. La puedes retirar en el café LSA del centro de Salta y se paga en efectivo o transferencia. ¿Te la reservo?",
+     "hora": "2026-12-23T00:52:00-03:00"
+    }
+   ]
   }
  ],
  "privada": "https://claude.ai/artifact/4yu6byweSGN4SsJ7E7moFe"
