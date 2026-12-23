@@ -9,5 +9,86 @@
    "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
    "id": "mkp-salta-pistolacapibara-20261221-1830"
   }
- ]
+ ],
+ "conversaciones": [
+  {
+   "id": "ba-cubo-1",
+   "canal": "Marketplace",
+   "producto": "Cubo didáctico de madera 8 en 1",
+   "foto": "fotos/cubo.jpg",
+   "estado": "Respondido",
+   "fecha": "2026-12-23T00:16:00-03:00",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "Hola. ¿Sigue estando disponible?",
+     "hora": "2026-12-22T22:46:00-03:00"
+    },
+    {
+     "de": "tu",
+     "texto": "¡Hola! Sí, está disponible. Cuesta $90.000 y es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario. ¿Te lo reservo?",
+     "hora": "2026-12-23T00:16:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "ba-cubo-2",
+   "canal": "Marketplace",
+   "producto": "Cubo didáctico de madera 8 en 1",
+   "foto": "fotos/cubo.jpg",
+   "estado": "Respondido",
+   "fecha": "2026-12-23T00:18:00-03:00",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "Hola. ¿Sigue estando disponible?",
+     "hora": "2026-12-22T22:41:00-03:00"
+    },
+    {
+     "de": "tu",
+     "texto": "¡Hola! Sí, está disponible. Cuesta $90.000 y es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario. ¿Te lo reservo?",
+     "hora": "2026-12-23T00:18:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "ba-huerta-1",
+   "canal": "Marketplace",
+   "producto": "Juego huerta de madera",
+   "foto": "fotos/huerta.jpg",
+   "estado": "Respondido",
+   "fecha": "2026-12-23T00:20:00-03:00",
+   "nota": "La huerta se vendió por Mercado Libre: si confirma, avisarle.",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "¿Sigue disponible?",
+     "hora": "2026-12-22T22:16:00-03:00"
+    },
+    {
+     "de": "tu",
+     "texto": "¡Hola! Sí, está disponible. Cuesta $28.000 y es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario. ¿Te lo reservo?",
+     "hora": "2026-12-23T00:20:00-03:00"
+    }
+   ]
+  },
+  {
+   "id": "salta-pistola-1",
+   "canal": "Marketplace Salta",
+   "producto": "Pistola de burbujas eléctrica capibara con luz",
+   "foto": null,
+   "estado": "Sin responder",
+   "fecha": "2026-12-21T17:43:00-03:00",
+   "nota": "Falta que se vuelva a iniciar sesión en el Facebook de Daisi.",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "Hola. ¿Sigue estando disponible?",
+     "hora": "2026-12-21T17:43:00-03:00"
+    }
+   ],
+   "borrador": "¡Hola! Sí, todavía está disponible. Cuesta $11.900 y es nueva. La puedes retirar en el café LSA del centro de Salta y se paga en efectivo o transferencia. ¿Te la reservo?"
+  }
+ ],
+ "privada": "https://claude.ai/artifact/4yu6byweSGN4SsJ7E7moFe"
 }
