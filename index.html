@@ -239,7 +239,7 @@ let ctx=null,prev=null;
 const beep=()=>{if(!ctx)return;try{const t=ctx.currentTime;[[880,0],[1175,.18],[1568,.36]].forEach(([f,d])=>{const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;o.connect(g);g.connect(ctx.destination);g.gain.setValueAtTime(0,t+d);g.gain.linearRampToValueAtTime(.35,t+d+.02);g.gain.exponentialRampToValueAtTime(.001,t+d+.5);o.start(t+d);o.stop(t+d+.55)})}catch(e){}};
 document.getElementById('sonido').addEventListener('click',async(e)=>{try{if(!ctx)ctx=new (window.AudioContext||window.webkitAudioContext)();await ctx.resume();beep();e.target.textContent='🔔 Sonido activado';e.target.style.background='transparent';e.target.style.color='var(--fb)'}catch(x){e.target.textContent='No se pudo activar el sonido'}});
 const firma=(ms)=>((ms&&ms.mensajes)||[]).map(m=>m.id).sort().join('|');
-const revisar=()=>get('datos/mensajes.json').then(ms=>{if(!ms)return;const f=firma(ms);if(prev!==null&&f!==prev){const nuevos=f.split('|').filter(x=>x&&!prev.split('|').includes(x));if(nuevos.length){beep();setTimeout(()=>location.reload(),1500)}}prev=f});
+const revisar=()=>get('datos/mensajes.json').then(ms=>{if(!ms)return;const f=firma(ms);if(prev!==null&&f!==prev){const nuevos=f.split('|').filter(x=>x&&!prev.split('|').includes(x));if(nuevos.length){beep();document.title='(¡Nuevo!) '+document.title.replace(/^\(¡Nuevo!\) /,'');const b=document.getElementById('sonido');b.textContent='🔔 ¡Mensaje nuevo! Toca para ver';b.onclick=()=>location.reload()}}prev=f});
 revisar();setInterval(revisar,60000);
 }
 </script>
