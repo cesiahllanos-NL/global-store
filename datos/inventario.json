@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T12:20:00-03:00",
+ "actualizado": "2026-12-23T00:23:46-04:00",
  "productos": [
   {
    "producto": "Utensilios de cocina 12 pzs",
@@ -161,7 +161,7 @@
    "colores": [
     {
      "color": "Único",
-     "ba": 1,
+     "ba": 0,
      "salta": null
     }
    ]

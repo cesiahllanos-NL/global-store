@@ -7,5 +7,14 @@
   "precio": 10999,
   "estado": "Entregada",
   "canal": "Mercado Libre"
+ },
+ {
+  "fecha": "2026-12-23T00:30:00-03:00",
+  "producto": "Juego huerta de madera",
+  "variante": "Único",
+  "unidades": 1,
+  "precio": 32900,
+  "canal": "Mercado Libre",
+  "estado": "Por entregar (sale de Buenos Aires)"
  }
 ]
