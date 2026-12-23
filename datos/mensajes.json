@@ -1,15 +1,6 @@
 {
- "actualizado": "2026-12-23T01:05:00-03:00",
- "mensajes": [
-  {
-   "canal": "Marketplace",
-   "tipo": "Mensaje sin responder",
-   "producto": "Juego huerta de madera",
-   "fecha": "2026-12-23T00:38:00-03:00",
-   "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
-   "id": "mkp-ba-huerta-20261223-0038"
-  }
- ],
+ "actualizado": "2026-12-23T06:53:00-03:00",
+ "mensajes": [],
  "conversaciones": [
   {
    "id": "ba-cubo-1",
@@ -56,9 +47,9 @@
    "canal": "Marketplace",
    "producto": "Juego huerta de madera",
    "foto": "fotos/huerta.jpg",
-   "estado": "Sin responder",
-   "fecha": "2026-12-23T00:38:00-03:00",
-   "nota": "La huerta se vendió por Mercado Libre: si confirma, avisarle.",
+   "estado": "Vendido",
+   "fecha": "2026-12-23T06:52:00-03:00",
+   "nota": "Se le avisó que la huerta ya se vendió.",
    "chat": [
     {
      "de": "cliente",
@@ -74,9 +65,13 @@
      "de": "cliente",
      "texto": "Las piezas no son tan chiquitas no? Xq es para bebé de 1 año",
      "hora": "2026-12-23T00:38:00-03:00"
+    },
+    {
+     "de": "tu",
+     "texto": "¡Hola! Perdón, te tengo que corregir: la huerta se vendió hace un rato y ya no me queda. Disculpa la confusión.",
+     "hora": "2026-12-23T06:52:00-03:00"
     }
-   ],
-   "borrador": "¡Hola! Perdón, te tengo que corregir: la huerta se vendió hace un rato y ya no me queda. Disculpa la confusión."
+   ]
   },
   {
    "id": "salta-pistola-1",
