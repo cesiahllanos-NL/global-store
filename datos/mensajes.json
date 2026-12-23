@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-23T06:53:00-03:00",
- "mensajes": [],
+ "actualizado": "2026-12-23T09:20:00-03:00",
+ "mensajes": [
+  {
+   "canal": "Marketplace Buenos Aires",
+   "tipo": "Mensaje",
+   "producto": "Sillón puff fiaca (usado)",
+   "fecha": "2026-12-23T08:11:00-03:00",
+   "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
+   "id": "fb-ba-puff-20261223"
+  }
+ ],
  "conversaciones": [
   {
    "id": "ba-cubo-1",
