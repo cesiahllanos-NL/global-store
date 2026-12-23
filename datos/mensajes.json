@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T09:20:00-03:00",
+ "actualizado": "2026-12-23T12:45:00-03:00",
  "mensajes": [
   {
    "canal": "Marketplace Buenos Aires",
@@ -8,6 +8,22 @@
    "fecha": "2026-12-23T08:11:00-03:00",
    "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
    "id": "fb-ba-puff-20261223"
+  },
+  {
+   "canal": "Marketplace Buenos Aires",
+   "tipo": "Mensaje",
+   "producto": "Cepillo de pelo gatita celeste",
+   "fecha": "2026-12-23T12:30:00-03:00",
+   "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
+   "id": "fb-ba-cepillo-20261223"
+  },
+  {
+   "canal": "Marketplace Buenos Aires",
+   "tipo": "Mensaje",
+   "producto": "Cubo didáctico de madera 8 en 1",
+   "fecha": "2026-12-23T12:37:00-03:00",
+   "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
+   "id": "fb-ba-cubo-20261223"
   }
  ],
  "conversaciones": [
