@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-23T00:53:00-03:00",
- "mensajes": [],
+ "actualizado": "2026-12-23T01:05:00-03:00",
+ "mensajes": [
+  {
+   "canal": "Marketplace",
+   "tipo": "Mensaje sin responder",
+   "producto": "Juego huerta de madera",
+   "fecha": "2026-12-23T00:38:00-03:00",
+   "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
+   "id": "mkp-ba-huerta-20261223-0038"
+  }
+ ],
  "conversaciones": [
   {
    "id": "ba-cubo-1",
@@ -47,8 +56,8 @@
    "canal": "Marketplace",
    "producto": "Juego huerta de madera",
    "foto": "fotos/huerta.jpg",
-   "estado": "Respondido",
-   "fecha": "2026-12-23T00:20:00-03:00",
+   "estado": "Sin responder",
+   "fecha": "2026-12-23T00:38:00-03:00",
    "nota": "La huerta se vendió por Mercado Libre: si confirma, avisarle.",
    "chat": [
     {
@@ -60,8 +69,14 @@
      "de": "tu",
      "texto": "¡Hola! Sí, está disponible. Cuesta $28.000 y es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario. ¿Te lo reservo?",
      "hora": "2026-12-23T00:20:00-03:00"
+    },
+    {
+     "de": "cliente",
+     "texto": "Las piezas no son tan chiquitas no? Xq es para bebé de 1 año",
+     "hora": "2026-12-23T00:38:00-03:00"
     }
-   ]
+   ],
+   "borrador": "¡Hola! Perdón, te tengo que corregir: la huerta se vendió hace un rato y ya no me queda. Disculpa la confusión."
   },
   {
    "id": "salta-pistola-1",
