@@ -91,6 +91,7 @@ footer{color:var(--mut);font-size:13px;padding:20px 0 40px}
 <main>
 <section id="mensajes">
 <h2>Mensajes</h2>
+<button id="sonido" type="button" style="font:600 15px inherit;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--fb);background:var(--fb);color:#fff;cursor:pointer;margin:0 0 12px">🔔 Activar sonido</button>
 <p class="note">Preguntas y mensajes sin responder de Mercado Libre, Marketplace Buenos Aires y Marketplace Salta (Facebook de Daisi). Se revisan cada 15 minutos y llega un correo cuando hay uno nuevo. Abajo ves cada conversación con la foto del producto. Por privacidad, aquí no aparecen los nombres de los clientes; con nombres está en tu página privada.</p>
 <div class="list" id="msgs"></div>
 <h3 style="margin:26px 0 0">Conversaciones</h3>
@@ -232,6 +233,15 @@ get('datos/respuestas.json').then((R) => {
   sel.onchange = draw; draw();
 });
 })();
+
+{
+let ctx=null,prev=null;
+const beep=()=>{if(!ctx)return;try{const t=ctx.currentTime;[[880,0],[1175,.18],[1568,.36]].forEach(([f,d])=>{const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;o.connect(g);g.connect(ctx.destination);g.gain.setValueAtTime(0,t+d);g.gain.linearRampToValueAtTime(.35,t+d+.02);g.gain.exponentialRampToValueAtTime(.001,t+d+.5);o.start(t+d);o.stop(t+d+.55)})}catch(e){}};
+document.getElementById('sonido').addEventListener('click',async(e)=>{try{if(!ctx)ctx=new (window.AudioContext||window.webkitAudioContext)();await ctx.resume();beep();e.target.textContent='🔔 Sonido activado';e.target.style.background='transparent';e.target.style.color='var(--fb)'}catch(x){e.target.textContent='No se pudo activar el sonido'}});
+const firma=(ms)=>((ms&&ms.mensajes)||[]).map(m=>m.id).sort().join('|');
+const revisar=()=>get('datos/mensajes.json').then(ms=>{if(!ms)return;const f=firma(ms);if(prev!==null&&f!==prev){const nuevos=f.split('|').filter(x=>x&&!prev.split('|').includes(x));if(nuevos.length){beep();setTimeout(()=>location.reload(),1500)}}prev=f});
+revisar();setInterval(revisar,60000);
+}
 </script>
 </body>
 </html>
