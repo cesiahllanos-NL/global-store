@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T12:45:00-03:00",
+ "actualizado": "2026-12-24T00:20:00-03:00",
  "mensajes": [
   {
    "canal": "Marketplace Buenos Aires",
@@ -24,6 +24,22 @@
    "fecha": "2026-12-23T12:37:00-03:00",
    "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
    "id": "fb-ba-cubo-20261223"
+  },
+  {
+   "canal": "Marketplace Buenos Aires",
+   "tipo": "Mensaje",
+   "producto": "Cubo didáctico de madera 8 en 1",
+   "fecha": "2026-12-23T22:32:00-03:00",
+   "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
+   "id": "fb-ba-cubo-20261223b"
+  },
+  {
+   "canal": "Marketplace Buenos Aires",
+   "tipo": "Mensaje",
+   "producto": "Sillón puff fiaca (usado)",
+   "fecha": "2026-12-23T15:21:00-03:00",
+   "link": "https://www.facebook.com/marketplace/inbox?targetTab=SELLER",
+   "id": "fb-ba-puff-20261223b"
   }
  ],
  "conversaciones": [
