@@ -93,6 +93,8 @@ footer{color:var(--mut);font-size:13px;padding:20px 0 40px}
 <h2>Mensajes</h2>
 <button id="sonido" type="button" style="font:600 15px inherit;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--fb);background:var(--fb);color:#fff;cursor:pointer;margin:0 0 12px">🔔 Activar sonido</button>
 <p class="note">Preguntas y mensajes sin responder de Mercado Libre, Marketplace Buenos Aires y Marketplace Salta (Facebook de Daisi). Se revisan cada 15 minutos y llega un correo cuando hay uno nuevo. Abajo ves cada conversación con la foto del producto. Por privacidad, aquí no aparecen los nombres de los clientes; con nombres está en tu página privada.</p>
+<a href="https://claude.ai/artifact/4yu6byweSGN4SsJ7E7moFe" target="_blank" rel="noopener" style="display:block;text-align:center;font:700 18px inherit;min-height:52px;line-height:52px;margin:0 0 14px;border-radius:999px;background:#1f7a3d;color:#fff;text-decoration:none">✅ Responder todos los mensajes</a>
+<p class="note" style="margin-top:0">Se abre tu página privada (solo tú puedes entrar). Ahí cada mensaje tiene la respuesta lista: la puedes cambiar y tocas "Responder". Claude la envía al cliente en la próxima revisión, en máximo 15 minutos.</p>
 <div class="list" id="msgs"></div>
 <h3 style="margin:26px 0 0">Conversaciones</h3>
 <div class="convs" id="convs"></div>
@@ -190,7 +192,7 @@ Promise.all([get('datos/productos.json'), get('datos/ventas.json'), get('datos/m
   $('msgs').innerHTML = M.length ? M.map((m) =>
     `<div class="item"><span class="badge ${bc(m.canal)}">${esc(m.canal)}</span>
 <div><div class="t">${esc(m.tipo || 'Mensaje')} sobre ${esc(m.producto || 'una publicación')}</div><div class="m">${ago(m.fecha)}${/salta/i.test(m.canal) ? ' · se abre en el Facebook de Daisi' : ''}</div></div>
-<a class="btn" href="${esc(m.link)}" target="_blank" rel="noopener">Responder</a></div>`).join('') : '<div class="empty">No hay mensajes sin responder.</div>';
+<span style="display:flex;flex-direction:column;gap:6px;align-items:flex-end"><a class="btn" href="https://claude.ai/artifact/4yu6byweSGN4SsJ7E7moFe" target="_blank" rel="noopener" style="background:#1f7a3d;color:#fff">✅ Responder</a><a href="${esc(m.link)}" target="_blank" rel="noopener" style="font-size:13px;color:var(--mlink)">Ver chat original</a></span></div>`).join('') : '<div class="empty">No hay mensajes sin responder.</div>';
   const C = (ms && ms.conversaciones) || [];
   const hh = (d) => { const x = new Date(d); return isNaN(x) ? '' : x.toLocaleString('es-AR', { weekday: 'short', hour: '2-digit', minute: '2-digit' }); };
   $('convs').innerHTML = C.length ? C.slice().sort((a, b) => (a.estado === 'Sin responder' ? 0 : 1) - (b.estado === 'Sin responder' ? 0 : 1) || String(b.fecha).localeCompare(String(a.fecha))).map((c) =>
