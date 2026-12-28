@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-26T00:05:00-03:00",
- "mensajes": [],
+ "actualizado": "2026-12-27T23:15:00-04:00",
+ "mensajes": [
+  {
+   "id": "salta-donas",
+   "canal": "Marketplace Salta",
+   "producto": "Máquina para hacer donas eléctrica mini",
+   "estado": "Sin responder",
+   "pendiente": "Confirmar la dirección del café LSA para la entrega del lunes"
+  }
+ ],
  "conversaciones": [
   {
    "id": "ba-cubo-1",
