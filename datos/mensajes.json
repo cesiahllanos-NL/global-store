@@ -1,126 +1,126 @@
 {
- "actualizado": "2026-12-27T23:15:00-04:00",
- "mensajes": [
-  {
-   "id": "salta-donas",
-   "canal": "Marketplace Salta",
-   "producto": "Máquina para hacer donas eléctrica mini",
-   "estado": "Sin responder",
-   "pendiente": "Confirmar la dirección del café LSA para la entrega del lunes"
-  }
- ],
- "conversaciones": [
-  {
-   "id": "ba-cubo-1",
-   "canal": "Marketplace",
-   "producto": "Cubo didáctico de madera 8 en 1",
-   "foto": "fotos/cubo.jpg",
-   "estado": "Respondido",
-   "fecha": "2026-12-23T00:16:00-03:00",
-   "chat": [
+  "actualizado": "2026-12-29T08:30:00-04:00",
+  "mensajes": [
     {
-     "de": "cliente",
-     "texto": "Hola. ¿Sigue estando disponible?",
-     "hora": "2026-12-22T22:46:00-03:00"
-    },
-    {
-     "de": "tu",
-     "texto": "¡Hola! Sí, está disponible. Cuesta $90.000 y es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario. ¿Te lo reservo?",
-     "hora": "2026-12-23T00:16:00-03:00"
+      "id": "salta-donas",
+      "canal": "Marketplace Salta",
+      "producto": "Máquina para hacer donas eléctrica mini",
+      "estado": "Sin responder",
+      "pendiente": "Confirmar si la máquina es nueva, si aceptas transferencia + retiro por Uber (o dejarlo para el miércoles 30/12) y la dirección del café LSA"
     }
-   ]
-  },
-  {
-   "id": "ba-cubo-2",
-   "canal": "Marketplace",
-   "producto": "Cubo didáctico de madera 8 en 1",
-   "foto": "fotos/cubo.jpg",
-   "estado": "Respondido",
-   "fecha": "2026-12-23T00:18:00-03:00",
-   "chat": [
+  ],
+  "conversaciones": [
     {
-     "de": "cliente",
-     "texto": "Hola. ¿Sigue estando disponible?",
-     "hora": "2026-12-22T22:41:00-03:00"
+      "id": "ba-cubo-1",
+      "canal": "Marketplace",
+      "producto": "Cubo didáctico de madera 8 en 1",
+      "foto": "fotos/cubo.jpg",
+      "estado": "Respondido",
+      "fecha": "2026-12-23T00:16:00-03:00",
+      "chat": [
+        {
+          "de": "cliente",
+          "texto": "Hola. ¿Sigue estando disponible?",
+          "hora": "2026-12-22T22:46:00-03:00"
+        },
+        {
+          "de": "tu",
+          "texto": "¡Hola! Sí, está disponible. Cuesta $90.000 y es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario. ¿Te lo reservo?",
+          "hora": "2026-12-23T00:16:00-03:00"
+        }
+      ]
     },
     {
-     "de": "tu",
-     "texto": "¡Hola! Sí, está disponible. Cuesta $90.000 y es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario. ¿Te lo reservo?",
-     "hora": "2026-12-23T00:18:00-03:00"
+      "id": "ba-cubo-2",
+      "canal": "Marketplace",
+      "producto": "Cubo didáctico de madera 8 en 1",
+      "foto": "fotos/cubo.jpg",
+      "estado": "Respondido",
+      "fecha": "2026-12-23T00:18:00-03:00",
+      "chat": [
+        {
+          "de": "cliente",
+          "texto": "Hola. ¿Sigue estando disponible?",
+          "hora": "2026-12-22T22:41:00-03:00"
+        },
+        {
+          "de": "tu",
+          "texto": "¡Hola! Sí, está disponible. Cuesta $90.000 y es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario. ¿Te lo reservo?",
+          "hora": "2026-12-23T00:18:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "ba-huerta-1",
+      "canal": "Marketplace",
+      "producto": "Juego huerta de madera",
+      "foto": "fotos/huerta.jpg",
+      "estado": "Vendido",
+      "fecha": "2026-12-23T06:52:00-03:00",
+      "nota": "Se le avisó que la huerta ya se vendió.",
+      "chat": [
+        {
+          "de": "cliente",
+          "texto": "¿Sigue disponible?",
+          "hora": "2026-12-22T22:16:00-03:00"
+        },
+        {
+          "de": "tu",
+          "texto": "¡Hola! Sí, está disponible. Cuesta $28.000 y es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario. ¿Te lo reservo?",
+          "hora": "2026-12-23T00:20:00-03:00"
+        },
+        {
+          "de": "cliente",
+          "texto": "Las piezas no son tan chiquitas no? Xq es para bebé de 1 año",
+          "hora": "2026-12-23T00:38:00-03:00"
+        },
+        {
+          "de": "tu",
+          "texto": "¡Hola! Perdón, te tengo que corregir: la huerta se vendió hace un rato y ya no me queda. Disculpa la confusión.",
+          "hora": "2026-12-23T06:52:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "salta-pistola-1",
+      "canal": "Marketplace Salta",
+      "producto": "Pistola de burbujas eléctrica capibara con luz",
+      "foto": null,
+      "estado": "Respondido",
+      "fecha": "2026-12-23T00:50:00-03:00",
+      "chat": [
+        {
+          "de": "cliente",
+          "texto": "Hola. ¿Sigue estando disponible?",
+          "hora": "2026-12-21T17:43:00-03:00"
+        },
+        {
+          "de": "tu",
+          "texto": "¡Hola! Perdón por la demora. Sí, todavía está disponible. Cuesta $11.900 y es nueva. La puedes retirar en el café LSA del centro de Salta y se paga en efectivo o transferencia. ¿Te la reservo?",
+          "hora": "2026-12-23T00:50:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "salta-pistola-2",
+      "canal": "Marketplace Salta",
+      "producto": "Pistola de burbujas eléctrica My Melody con luz y frasco",
+      "foto": null,
+      "estado": "Respondido",
+      "fecha": "2026-12-23T00:52:00-03:00",
+      "chat": [
+        {
+          "de": "cliente",
+          "texto": "Hola que precio?",
+          "hora": "2026-12-22T08:59:00-03:00"
+        },
+        {
+          "de": "tu",
+          "texto": "¡Hola! Cuesta $11.900 y es nueva. La puedes retirar en el café LSA del centro de Salta y se paga en efectivo o transferencia. ¿Te la reservo?",
+          "hora": "2026-12-23T00:52:00-03:00"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "ba-huerta-1",
-   "canal": "Marketplace",
-   "producto": "Juego huerta de madera",
-   "foto": "fotos/huerta.jpg",
-   "estado": "Vendido",
-   "fecha": "2026-12-23T06:52:00-03:00",
-   "nota": "Se le avisó que la huerta ya se vendió.",
-   "chat": [
-    {
-     "de": "cliente",
-     "texto": "¿Sigue disponible?",
-     "hora": "2026-12-22T22:16:00-03:00"
-    },
-    {
-     "de": "tu",
-     "texto": "¡Hola! Sí, está disponible. Cuesta $28.000 y es nuevo, en su caja. Lo puedes retirar en Palermo, cerca de Plaza Italia, coordinando día y horario. ¿Te lo reservo?",
-     "hora": "2026-12-23T00:20:00-03:00"
-    },
-    {
-     "de": "cliente",
-     "texto": "Las piezas no son tan chiquitas no? Xq es para bebé de 1 año",
-     "hora": "2026-12-23T00:38:00-03:00"
-    },
-    {
-     "de": "tu",
-     "texto": "¡Hola! Perdón, te tengo que corregir: la huerta se vendió hace un rato y ya no me queda. Disculpa la confusión.",
-     "hora": "2026-12-23T06:52:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "salta-pistola-1",
-   "canal": "Marketplace Salta",
-   "producto": "Pistola de burbujas eléctrica capibara con luz",
-   "foto": null,
-   "estado": "Respondido",
-   "fecha": "2026-12-23T00:50:00-03:00",
-   "chat": [
-    {
-     "de": "cliente",
-     "texto": "Hola. ¿Sigue estando disponible?",
-     "hora": "2026-12-21T17:43:00-03:00"
-    },
-    {
-     "de": "tu",
-     "texto": "¡Hola! Perdón por la demora. Sí, todavía está disponible. Cuesta $11.900 y es nueva. La puedes retirar en el café LSA del centro de Salta y se paga en efectivo o transferencia. ¿Te la reservo?",
-     "hora": "2026-12-23T00:50:00-03:00"
-    }
-   ]
-  },
-  {
-   "id": "salta-pistola-2",
-   "canal": "Marketplace Salta",
-   "producto": "Pistola de burbujas eléctrica My Melody con luz y frasco",
-   "foto": null,
-   "estado": "Respondido",
-   "fecha": "2026-12-23T00:52:00-03:00",
-   "chat": [
-    {
-     "de": "cliente",
-     "texto": "Hola que precio?",
-     "hora": "2026-12-22T08:59:00-03:00"
-    },
-    {
-     "de": "tu",
-     "texto": "¡Hola! Cuesta $11.900 y es nueva. La puedes retirar en el café LSA del centro de Salta y se paga en efectivo o transferencia. ¿Te la reservo?",
-     "hora": "2026-12-23T00:52:00-03:00"
-    }
-   ]
-  }
- ],
- "privada": "https://claude.ai/artifact/4yu6byweSGN4SsJ7E7moFe"
+  ],
+  "privada": "https://claude.ai/artifact/4yu6byweSGN4SsJ7E7moFe"
 }
