@@ -1,14 +1,6 @@
 {
-  "actualizado": "2026-12-29T08:30:00-04:00",
-  "mensajes": [
-    {
-      "id": "salta-donas",
-      "canal": "Marketplace Salta",
-      "producto": "Máquina para hacer donas eléctrica mini",
-      "estado": "Sin responder",
-      "pendiente": "Confirmar si la máquina es nueva, si aceptas transferencia + retiro por Uber (o dejarlo para el miércoles 30/12) y la dirección del café LSA"
-    }
-  ],
+  "actualizado": "2026-12-29T08:15:00-04:00",
+  "mensajes": [],
   "conversaciones": [
     {
       "id": "ba-cubo-1",
