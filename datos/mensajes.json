@@ -1,6 +1,14 @@
 {
-  "actualizado": "2026-12-29T09:15:00-04:00",
-  "mensajes": [],
+  "actualizado": "2026-12-29T16:05:00-03:00",
+  "mensajes": [
+    {
+      "id": "ba-puff",
+      "canal": "Marketplace Buenos Aires",
+      "producto": "Sillón puff fiaca grande de eco cuero gris oscuro, usado",
+      "estado": "Sin responder",
+      "pendiente": "Otro interesado pregunta si sigue disponible; estaba guardado para una clienta que no confirmó día. ¿Se lo ofrezco?"
+    }
+  ],
   "conversaciones": [
     {
       "id": "ba-cubo-1",
